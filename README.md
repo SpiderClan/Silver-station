@@ -2,9 +2,7 @@ RimStation это проект который переосмысляет кон�
 
 ## Links
 
-<div class="header" align="center">  
-
-[Discord]([https://discord.ss14.io/](https://discord.gg/qZPHqZaDnf)
+[Discord]([https://discord.ss14.io/](https://discord.gg/qZPHqZaDnf))
 
 </div>
 
